@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men Dresses - Dressify</title>
+  <link rel="stylesheet" href="men.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <div class="logo-circle">D</div>
+      <h1>Dressify</h1>
+    </div>
+    <nav>
+      <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="product.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+  </header>
+
+  <!-- Body -->
+  <main>
+    <section class="products">
+      <h2>Men's Collection</h2>
+      <div class="product-grid">
+
+        <!-- 10 Men Products -->
+        <div class="product-card">
+          <img src="men1.jpg" alt="Men Dress 1">
+          <h3>Formal Shirt</h3>
+          <p>$39.99</p>
+          <button onclick="addToCart('Formal Shirt',39.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men2.jpg" alt="Men Dress 2">
+          <h3>Casual T-Shirt</h3>
+          <p>$19.99</p>
+          <button onclick="addToCart('Casual T-Shirt',19.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men3.jpg" alt="Men Dress 3">
+          <h3>Blazer</h3>
+          <p>$89.99</p>
+          <button onclick="addToCart('Blazer',89.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men4.jpg" alt="Men Dress 4">
+          <h3>Denim Jeans</h3>
+          <p>$49.99</p>
+          <button onclick="addToCart('Denim Jeans',49.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men5.jpg" alt="Men Dress 5">
+          <h3>Leather Jacket</h3>
+          <p>$119.99</p>
+          <button onclick="addToCart('Leather Jacket',119.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men6.jpg" alt="Men Dress 6">
+          <h3>Polo T-Shirt</h3>
+          <p>$24.99</p>
+          <button onclick="addToCart('Polo T-Shirt',24.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men7.jpg" alt="Men Dress 7">
+          <h3>Hoodie</h3>
+          <p>$34.99</p>
+          <button onclick="addToCart('Hoodie',34.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men8.jpg" alt="Men Dress 8">
+          <h3>Track Pants</h3>
+          <p>$29.99</p>
+          <button onclick="addToCart('Track Pants',29.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men9.jpg" alt="Men Dress 9">
+          <h3>Suit Set</h3>
+          <p>$149.99</p>
+          <button onclick="addToCart('Suit Set',149.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="men10.jpg" alt="Men Dress 10">
+          <h3>Kurta Set</h3>
+          <p>$59.99</p>
+          <button onclick="addToCart('Kurta Set',59.99)">Add to Cart</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Dressify. All Rights Reserved.</p>
+    <div class="social">
+      <a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    function addToCart(name, price) {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      cart.push({name: name, price: price});
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(name + " added to cart!");
+    }
+  </script>
+
+</body>
+</html>
